@@ -56,7 +56,6 @@ export async function sendCertificateEmail({
       <div style="background:#f8f9fa; border-left:4px solid #1a1a2e; padding:15px 20px; margin:25px 0; border-radius:0 6px 6px 0;">
         <p style="margin:0; font-size:14px; color:#666; line-height:1.8;">
           <strong>Nombre:</strong> ${attendee.nombre_completo}<br/>
-          <strong>Agencia:</strong> ${attendee.agencia}<br/>
           <strong>Fecha:</strong> ${new Date(attendee.fecha).toLocaleDateString('es-BO', {
             year: 'numeric',
             month: 'long',
